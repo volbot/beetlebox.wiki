@@ -5,3 +5,5 @@
 Armor
 
 [Armor sets](https://github.com/volbot/beetlebox/wiki/Armor)  
+
+[Armor upgrades](https://github.com/volbot/beetlebox/wiki/Armor-upgrades)  
