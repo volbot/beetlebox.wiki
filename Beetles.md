@@ -17,6 +17,15 @@ JUNEBUG - Forests, Plains, Hot areas
 
 ACTAEON - Jungles 
 
+# Capturing Beetles
+Beetles are able to be captured and put into tanks for storage or aesthetic purposes. 
+To capture a beetle, you will first need to craft a Catching Net and a Beetle Jar.  
+
+<img src="https://dutchlicoriceland.neocities.org/netrecipewwik.png"/>  
+<img src="https://dutchlicoriceland.neocities.org/jarrecipewiki.png"/>  
+
+Once crafted, simply find your desired target and right click with the Catching Net (make sure you have a Beetle Jar in your inventory). This will transfer the beetle to the jar, which has a slightly different texture than the empty jar. 
+
 # Beetle Jelly 
   
 Each individual beetle also has its own unique stats. Compared to the average beetle, some can be larger/smaller, faster/slower, do more damage, or have more health than others.  
