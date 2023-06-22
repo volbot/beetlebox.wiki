@@ -20,4 +20,4 @@ Adds an elytra to the chestplate for added protection without sacrificing flight
 # Helmet Attack Upgrade Chip
 <img src="https://dutchlicoriceland.neocities.org/helmetattack.png"/> 
  
-Increases damage dealt to opponents.   
+Increases damage dealt to opponents when using weapons (swords, axes).   
