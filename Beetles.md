@@ -1,3 +1,4 @@
+# Spawns
 While beetles inhabit every biome in the overworld, specific ones are found within specific biomes. Every type of beetle will spawn in floral biomes.
    
 KABUTOMUSHI - Forests 
@@ -14,7 +15,9 @@ TITYUS - Forests, Plains
 
 JUNEBUG - Forests, Plains, Hot areas
 
-ACTAEON - Jungles  
+ACTAEON - Jungles 
+
+# Beetle Jelly 
   
 Each individual beetle also has its own unique stats. Compared to the average beetle, some can be larger/smaller, faster/slower, do more damage, or have more health than others.  
 
