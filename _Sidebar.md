@@ -1,9 +1,5 @@
 [Home](https://github.com/volbot/beetlebox/wiki)  
-
-Beetles and Jelly  
-
-[Beetles](https://github.com/volbot/beetlebox/wiki/Beetles)
-
-Armor
+  
+[Beetles and Jelly](https://github.com/volbot/beetlebox/wiki/Beetles)
 
 [Armor sets](https://github.com/volbot/beetlebox/wiki/Armor)  
