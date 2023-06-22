@@ -1,5 +1,8 @@
-Beetle armor offers the same protection as diamond armor, with the ability to add an elytra to the chestpiece.  
-In order to craft the armor, you will need gelatin glue, obsidian, elytrons of the armor style you want, and a diamond piece of what your making.      
+Beetle armor offers the same protection as diamond armor, with the ability to add an elytra to the chestpiece. 
+ 
+Below is an example of how to craft the leggings. To create the other pieces, change the center diamond armor with the piece you want to craft. To change the style of armor, change the 4 elytrons in each corner.  
+   
+<img src="https://dutchlicoriceland.neocities.org/crafting%20examplewiki.png"/>       
 
 # Kabutomushi Armor  
 <img src="https://dutchlicoriceland.neocities.org/kabu%20armorwiki.png"/>
