@@ -18,7 +18,10 @@ Grants fall damage immunity.
 Adds an elytra to the chestplate for added protection without sacrificing flight
 
 # Helmet Attack Upgrade Chip
-<img src="https://dutchlicoriceland.neocities.org/helmetattack.png"/> 
- 
-Increases damage dealt to opponents when using weapons (swords, axes).  
-Different beetle helmet have different abilities when using this upgrade!     
+<img src="https://dutchlicoriceland.neocities.org/helmetattack.png"/>
+   
+<b>Different beetle helmets have different abilities when using this upgrade!</b>  
+
+Kabutomushi, Atlas, Elephant and Actaeon helmets have a flip attack, which launches enemies in the air.  
+Hercules, Titanus and Tityus helmets have a pinch attack, which deals extra delayed damage.  
+Junebug helmets have a headbutt attack, which slows enemies and stuns them.    
