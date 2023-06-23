@@ -5,7 +5,7 @@ To begin, you need to craft a Dormant Beetle Upgrade Chip. Each Dormant Chip goe
 # Leggings Wall-Climb Upgrade Chip
 <img src="https://dutchlicoriceland.neocities.org/leggingswallclimbchip.png"/>  
 
-Allows you to climb walls like a spider, and is very useful when used in conjunction with the elytra upgrade. 
+Allows you to climb walls like a spider. 
 
 # Boots Fall-Damage Upgrade Chip
 <img src="https://dutchlicoriceland.neocities.org/falldamage.png"/>
