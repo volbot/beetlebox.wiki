@@ -24,4 +24,4 @@ Adds an elytra to the chestplate for added protection without sacrificing flight
 
 Kabutomushi, Atlas, Elephant and Actaeon helmets have a flip attack, which launches enemies in the air.  
 Hercules, Titanus and Tityus helmets have a pinch attack, which deals extra delayed damage.  
-Junebug helmets have a headbutt attack, which slows enemies and stuns them.    
+Junebug helmets have a headbutt attack, which slows enemies and stuns enemies.    
