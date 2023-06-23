@@ -20,4 +20,5 @@ Adds an elytra to the chestplate for added protection without sacrificing flight
 # Helmet Attack Upgrade Chip
 <img src="https://dutchlicoriceland.neocities.org/helmetattack.png"/> 
  
-Increases damage dealt to opponents when using weapons (swords, axes).   
+Increases damage dealt to opponents when using weapons (swords, axes).  
+Different beetle helmet have different abilities when using this upgrade!     
