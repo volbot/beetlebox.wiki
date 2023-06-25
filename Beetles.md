@@ -28,7 +28,7 @@ Once crafted, simply find your desired target and right click with the Catching 
 Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a Beetle Tank for further storage.
 
 # Breeding
-Beetles can be bred by feeding them sugarcane!
+Beetles can be bred by feeding them sugarcane!  
 Stats between parents will be shared to the offspring, so two beetles that are fast will make fast offspring.
 
 # Beetle Jelly 
