@@ -18,9 +18,9 @@ Actaeon Beetle
 
 # Armors
 
-Kabutomushi Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#kabutomushi-armor">Kabutomushi Armor
 
-Hercules Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#hercules-armor">Hercules Armor
 
 Titanus Armor
 
