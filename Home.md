@@ -4,6 +4,12 @@ It is highly recommend to use some type of item viewer in order to look at every
 
 [Beetles and Jelly](https://github.com/volbot/beetlebox/wiki/Beetles)  
 
-[Armor sets](https://github.com/volbot/beetlebox/wiki/Armor)
+[Armor sets](https://github.com/volbot/beetlebox/wiki/Armor)  
+
+[Armor Upgrades](https://github.com/volbot/beetlebox/wiki/Armor-upgrades)
+
+[Items](https://github.com/volbot/beetlebox/wiki/Items)
+
+[Index](https://github.com/volbot/beetlebox/wiki/Index)
 
  
