@@ -29,7 +29,7 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 # Breeding
 Beetles can be bred by feeding them sugarcane!  
-Stats between parents will be shared to the offspring, so two beetles that are fast will make fast offspring.
+Stats between parents will be shared to the offspring, so two beetles that are fast will make fast offspring. This can be used to your advantage, you can breed certain stats out of beetles or make certain stats more prevalent to gain an advantage in certain areas. This is also very useful when used with beetle jelly, as you can really max out stats fast by breeding the beetles beforehand.  
 
 # Beetle Jelly 
   
