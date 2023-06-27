@@ -22,17 +22,17 @@ Actaeon Beetle
 
 <a href="https://github.com/volbot/beetlebox/wiki/Armor#hercules-armor">Hercules Armor
 
-Titanus Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#titanus-armor">Titanus Armor
 
-Atlas Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#atlas-armor">Atlas Armor
 
-Elephant Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#elephant-armor">Elephant Armor
 
-Tityus Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#tityus-armor">Tityus Armor
 
-June Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#june-armor">June Armor
 
-Actaeon Armor
+<a href="https://github.com/volbot/beetlebox/wiki/Armor#actaeon-armor">Actaeon Armor
 
 # Items
 
