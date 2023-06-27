@@ -25,7 +25,8 @@ To capture a beetle, you will first need to craft a Catching Net and a Beetle Ja
 <img src="https://dutchlicoriceland.neocities.org/jarrecipewiki.png"/>  
 
 Once crafted, simply find your desired target and right click with the Catching Net (make sure you have a Beetle Jar in your inventory). This will transfer the beetle to the jar, indicated by a having a slightly different texture than the empty jar.  
-Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a Beetle Tank for further storage.
+Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a Beetle Tank for further storage.  
+Legendary beetle jars are unable to be crafted at the moment, however once they are they will be able to hold not only beetles, but any mob.
 
 # Breeding
 Beetles can be bred by feeding them sugarcane!  
