@@ -36,45 +36,45 @@ Actaeon Beetle
 
 # Items
 
-Beetle Jar
+<a href="https://www.youtube.com/watch?v=pVNDnJMwEig&list=LL&index=4&ab_channel=DaFuq%21%3FBoom%21">Beetle Jar
 
 Legendary Beetle Jar
 
-Catching Net
+<a href="https://www.youtube.com/watch?v=pVNDnJMwEig&list=LL&index=4&ab_channel=DaFuq%21%3FBoom%21">Catching Net
 
-Gelatin Powder
+<a href="https://github.com/volbot/beetlebox/wiki/Items#gelatin-glue">Gelatin Powder
 
-Sugar Gelatin
+<a href="https://github.com/volbot/beetlebox/wiki/Items#gelatin-glue">Sugar Gelatin
 
-Gelatin Glue
+<a href="https://github.com/volbot/beetlebox/wiki/Items#gelatin-glue">Gelatin Glue
 
-Apple Syrup
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Apple Syrup
 
-Melon Syrup
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Melon Syrup
 
-Berry Syrup
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Berry Syrup
 
-Sugar Syrup
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Sugar Syrup
 
-Cactus Syrup
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Cactus Syrup
 
-Beetle Jelly
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Beetle Jelly
 
-Dormant Beetle Upgrade
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">Dormant Beetle Upgrade
 
-Helmet Attack Upgrade Chip
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#helmet-attack-upgrade-chip">Helmet Attack Upgrade Chip
 
-Chestplate Elytra Upgrade Chip
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#chestplate-elytra-upgrade-chip">Chestplate Elytra Upgrade Chip
 
-Leggings Wall-Climb Upgrade Chip
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#leggings-wall-climb-upgrade-chip">Leggings Wall-Climb Upgrade Chip
 
-Boots Fall-Damage Upgrade Chip
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#boots-fall-damage-upgrade-chip">Boots Fall-Damage Upgrade Chip
 
-Beetle Tank
+<a href="https://github.com/volbot/beetlebox/wiki/Items#beetle-tank">Beetle Tank
 
 Legendary Beetle Tank
 
-Boiler
+<a href="https://github.com/volbot/beetlebox/wiki/Items#boiler">Boiler
 
 
 
