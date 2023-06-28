@@ -36,11 +36,11 @@ Actaeon Beetle
 
 # Items
 
-<a href="https://www.youtube.com/watch?v=pVNDnJMwEig&list=LL&index=4&ab_channel=DaFuq%21%3FBoom%21">Beetle Jar
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#capturing-beetles">Beetle Jar
 
 Legendary Beetle Jar
 
-<a href="https://www.youtube.com/watch?v=pVNDnJMwEig&list=LL&index=4&ab_channel=DaFuq%21%3FBoom%21">Catching Net
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles#capturing-beetles">Catching Net
 
 <a href="https://github.com/volbot/beetlebox/wiki/Items#gelatin-glue">Gelatin Powder
 
