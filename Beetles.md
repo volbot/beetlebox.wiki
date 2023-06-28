@@ -36,7 +36,7 @@ Stats between parents will be shared to the offspring, so two beetles that are f
   
 Each individual beetle also has its own unique stats. Compared to the average beetle, some can be larger/smaller, faster/slower, do more damage, or have more health than others.  
 
-These stats can be changed using **Beetle Jelly**! To begin, put whichever food corresponds to the stat you want to increase in the boiler. After boiling you will be left with its raw syrup, which can then be crafted into jelly (example with apples shown below).  
+These stats can be changed using **Beetle Jelly**! To begin, put whichever food corresponds to the stat you want to increase in the boiler. After <a href="https://github.com/volbot/beetlebox/wiki/Items#boiler">boiling</a> you will be left with its raw syrup, which can then be crafted into jelly (example with apples shown below).  
     
 <img src="https://github.com/volbot/beetlebox/assets/95551680/5201252f-118c-4b5b-850b-84a13fb5dbdd" width="400"/> 
  
