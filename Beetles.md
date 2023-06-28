@@ -7,36 +7,36 @@ While beetles inhabit every biome in the overworld, specific ones are found with
 
 <b>TITANUS</b> - Forests, Jungles
 
-ATLAS - Jungles
+**ATLAS** - Jungles
 
-ELEPHANT - Jungles
+**ELEPHANT** - Jungles
 
-TITYUS - Forests, Plains
+**TITYUS** - Forests, Plains
 
-JUNEBUG - Forests, Plains, Hot areas
+**JUNEBUG** - Forests, Plains, Hot areas
 
-ACTAEON - Jungles 
+**ACTAEON** - Jungles 
 
 # Capturing Beetles
 Beetles are able to be captured and put into tanks for storage or aesthetic purposes. 
-To capture a beetle, you will first need to craft a Catching Net and a Beetle Jar.  
+To capture a beetle, you will first need to craft a **Catching Net** and a **Beetle Jar**.  
 
 <img src="https://dutchlicoriceland.neocities.org/netrecipewwik.png"/>  
 <img src="https://dutchlicoriceland.neocities.org/jarrecipewiki.png"/>  
 
-Once crafted, simply find your desired target and right click with the Catching Net (make sure you have a Beetle Jar in your inventory). This will transfer the beetle to the jar, indicated by a having a slightly different texture than the empty jar.  
-Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a Beetle Tank for further storage.  
-Legendary beetle jars are unable to be crafted at the moment, however once they are they will be able to hold not only beetles, but any mob.
+Once crafted, simply find your desired target and right click with the **Catching Net** (make sure you have an empty **Beetle Jar** in your inventory). This will transfer the beetle to the jar, which can be viewed by hovering over the jar and looking at its description.  
+Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a **Beetle Tank** for further storage.  
+Legendary Beetle Jars are unable to be crafted at the moment, however once they are they will be able to hold not only beetles, but any mob.
 
 # Breeding
 Beetles can be bred by feeding them sugarcane!  
-Stats between parents will be shared to the offspring, so two beetles that are fast will make fast offspring. This can be used to your advantage, you can breed certain stats out of beetles or make certain stats more prevalent to gain an advantage in certain areas. This is also very useful when used with beetle jelly, as you can really max out stats fast by breeding the beetles beforehand.  
+Stats between parents will be shared to the offspring, so two beetles that are fast will make fast offspring. This can be used to your advantage, you can breed certain stats out of beetles or make certain stats more prevalent to gain an advantage in certain areas. This is also very useful when used with **Beetle jelly**, as you can really max out stats fast by breeding the beetles beforehand.  
 
 # Beetle Jelly 
   
 Each individual beetle also has its own unique stats. Compared to the average beetle, some can be larger/smaller, faster/slower, do more damage, or have more health than others.  
 
-These stats can be changed using beetle jelly! To begin, put whichever food corresponds to the stat you want to increase in the boiler. After boiling you will be left with its raw syrup, which can then be crafted into jelly (example with apples shown below).  
+These stats can be changed using **Beetle Jelly**! To begin, put whichever food corresponds to the stat you want to increase in the boiler. After boiling you will be left with its raw syrup, which can then be crafted into jelly (example with apples shown below).  
     
 <img src="https://github.com/volbot/beetlebox/assets/95551680/5201252f-118c-4b5b-850b-84a13fb5dbdd" width="400"/> 
  
