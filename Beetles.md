@@ -1,11 +1,11 @@
 # Spawns
 While beetles inhabit every biome in the overworld, specific ones are found within specific biomes. Every type of beetle will spawn in floral biomes.
    
-KABUTOMUSHI - Forests 
+<b>KABUTOMUSHI</b> - Forests 
 
-HERCULES - Jungles
+<b>HERCULES</b> - Jungles
 
-TITANUS - Forests, Jungles
+<b>TITANUS</b> - Forests, Jungles
 
 ATLAS - Jungles
 
@@ -40,13 +40,13 @@ These stats can be changed using beetle jelly! To begin, put whichever food corr
     
 <img src="https://github.com/volbot/beetlebox/assets/95551680/5201252f-118c-4b5b-850b-84a13fb5dbdd" width="400"/> 
  
-Apple syrup - Max health increase 
+<b>Apple syrup</b> - Max health increase 
  
-Melon syrup - Size increase  
+<b>Melon syrup</b> - Size increase  
 
-Berry syrup - Damage increase 
+<b>Berry syrup</b> - Damage increase 
    
-Sugar syrup - Speed increase  
+<b>Sugar syrup</b> - Speed increase  
 
-Cactus syrup - No use yet
+<b>Cactus syrup</b> - No use yet
 
