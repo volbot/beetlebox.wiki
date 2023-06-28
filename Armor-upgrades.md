@@ -1,5 +1,5 @@
 Each piece of armor can be upgraded to have unique abilities!  
-To begin, you need to craft a Dormant Beetle Upgrade Chip. Each Dormant Chip goes on a different piece of armor.  
+To begin, you need to craft a **Dormant Beetle Upgrade Chip**. Each Upgrade Chip goes on a different piece of armor.  
 <b>Once the Dormant Chip is made, find any beetle and right click on it to activate the upgrade.</b>  
 
 # Leggings Wall-Climb Upgrade Chip
