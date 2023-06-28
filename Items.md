@@ -9,4 +9,4 @@ The boiler is an essential part of the mod and is used to craft Gelatin Glue and
 To use it, put the tank above a heat source (campfire, lava, etc.) and fill it with water.
 
 # Gelatin Glue
-Gelatin Glue is a slimeball substitute and is also used to make beetle armor! Start by adding any type of meat to the boiler (leather, raw meats). This will give you Gelatin Powder, which once combined with sugar in a crafting table, will give you Sugar Gelatin. This can then be smelted to receive Gelatin Glue. 
+Gelatin Glue is a slimeball substitute and is also used to make beetle armor! Start by adding any type of meat to the boiler (leather, raw meats). This will give you <b>Gelatin Powder</b>, which once combined with sugar in a crafting table, will give you <b>Sugar Gelatin</b>. This can then be smelted to receive <b>Gelatin Glue</b>. 
