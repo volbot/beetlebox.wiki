@@ -22,6 +22,6 @@ Adds an elytra to the chestplate for added protection without sacrificing flight
    
 <b>Different beetle helmets have different abilities when using this upgrade!</b>  
 
-Kabutomushi, Atlas, Elephant and Actaeon helmets have a flip attack, which launches enemies in the air.  
-Hercules, Titanus and Tityus helmets have a pinch attack, which deals extra delayed damage.  
-Junebug helmets have a headbutt attack, which slows and stuns enemies.    
+**Kabutomushi**, **Atlas**, **Elephant** and **Actaeon** helmets have a flip attack, which launches enemies in the air.  
+**Hercules**, **Titanus** and **Tityus** helmets have a pinch attack, which deals extra delayed damage.  
+**Junebug** helmets have a headbutt attack, which slows and stuns enemies.    
