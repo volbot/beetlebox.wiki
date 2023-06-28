@@ -1,6 +1,6 @@
 # Beetle Tank  
 
-The beetle tank is able to store beetles without them walking around in the overworld. To add a beetle to a tank, right click it with a filled beetle jar to transfer it. This feature will be heavily expanded upon in future updates.  
+The <b>Beetle Tank</b> is able to store beetles without them walking around in the overworld. To add a beetle to a tank, right click it with a filled <b>Beetle Jar</b> to transfer it. This feature will be heavily expanded upon in future updates.  
 
 The Legendary Beetle Tank is not yet craftable and has no use yet.
 
