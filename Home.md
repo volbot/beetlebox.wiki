@@ -1,14 +1,20 @@
 # Welcome to the beetlebox wiki!  
 Here you will find useful information on crafting recipes, machines, and other features within beetlebox.  
 
-[Beetles and Jelly](https://github.com/volbot/beetlebox/wiki/Beetles)  
+<a href="https://github.com/volbot/beetlebox/wiki/Beetles">Beetles and Jelly</a>    
+  
+<a href="https://github.com/volbot/beetlebox/wiki/Armor">Armor</a>  
 
-[Armor sets](https://github.com/volbot/beetlebox/wiki/Armor)  
+<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">Armor Upgrades</a>
 
-[Armor Upgrades](https://github.com/volbot/beetlebox/wiki/Armor-upgrades)
+<a href="https://github.com/volbot/beetlebox/wiki/Items">Items</a>
 
-[Items](https://github.com/volbot/beetlebox/wiki/Items)
+<a href="https://github.com/volbot/beetlebox/wiki/Index">Index</a>
 
-[Index](https://github.com/volbot/beetlebox/wiki/Index)
+<div>
+<a href="https://discord.gg/GyMTgPGM9R" target="_blank" rel="noopener noreferrer"><img src="https://volbot.neocities.org/images/stickers/discord.png" style="width:30%"></a>
+<a href="https://modrinth.com/mod/beetlebox" target="_blank" rel="noopener noreferrer"><img src="https://volbot.neocities.org/images/stickers/modrinth.png" style="width:30%"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/beetlebox" target="_blank" rel="noopener noreferrer"><img src="https://volbot.neocities.org/images/stickers/curseforge.png" style="width:30%"></a>
+</div>
 
  
