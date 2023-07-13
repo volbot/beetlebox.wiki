@@ -5,7 +5,7 @@ Below is an example of how to craft the leggings. To create the other pieces, ch
    
 <img src="https://dutchlicoriceland.neocities.org/crafting%20examplewiki.png"/> 
      
-| <h1>Kabutomushi Armor</h1> | <h1>Herculues Armor</h1> |
+| <h1>Kabutomushi Armor</h1> | <h1>Hercules Armor</h1> |
 | --------------- | --------------- |
 | <img src="https://dutchlicoriceland.neocities.org/kabu%20armorwiki.png"/> | <img src="https://dutchlicoriceland.neocities.org/herc%20armorwiki.png"/> |
 
