@@ -15,4 +15,10 @@ To obtain it, add either raw meat, leather, or kelp to the boiler. 2 of any ingr
 
 
 
-Combine this with sugar to get sugar gelatin, which then can then be smelted to receive <b>Gelatin Glue</b>. 
+Combine this with sugar to get sugar gelatin.</p>
+
+<img src="https://dutchlicoriceland.neocities.org/sugargelcraft.png"/>
+
+which then can then be smelted to receive <b>Gelatin Glue</b>.
+
+<img src="https://dutchlicoriceland.neocities.org/smeltingcraft.png"/> 
