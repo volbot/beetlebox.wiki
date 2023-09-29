@@ -47,5 +47,5 @@ These stats can be changed using **Beetle Jelly**! To begin, put whichever food 
    
 <b>Sugar syrup</b> - Speed increase  
 
-<b>Cactus syrup</b> - No use yet
+
 
