@@ -22,7 +22,7 @@ Adds a second, higher jump
 
 | | |
 | -------------- | -------------- |
-| <img src="https://dutchlicoriceland.neocities.org/elytabos.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_2jump.png" width=75%/> |
+| <img src="https://dutchlicoriceland.neocities.org/elytabos.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_elytrabos.png" width=75%/> |
 
 Provides thrust while flying
 
