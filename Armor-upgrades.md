@@ -1,22 +1,28 @@
 Each piece of armor can be upgraded, giving the user enhanced abilities. 
 To begin, you need to craft a **Dormant Beetle Upgrade Chip**. Each Upgrade Chip goes on a different piece of armor.  
-<b>Once the Dormant Chip is made, find any beetle and right click on it to activate the upgrade.</b>  
+<b>To do beetle crafting, find any beetle and right click on it with the Dormant Upgrade Bug</b>  
 
 # Beetle Elytra Upgrade Bug
 
 | | |
 | --------------- | --------------- |
-| <img src="https://dutchlicoriceland.neocities.org/Beetle_Elytra_Upgrade_Bug.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_Elytra_Upgrade.png" width=75%/> |
+| <img src="https://dutchlicoriceland.neocities.org/Beetle_Elytra_Upgrade_Bug.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_Elytra_Upgrade_1.png" width=75%/> |
 
 Enables elytra flight
 
 # Double Jump Upgrade Bug 
-<img src=""/>
+
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/2JUMPUPGRADE.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_2jump.png" width=75%/> |
 
 Adds a second, higher jump
 
 # Elytra Boost Upgrade Bug
-<img src=""/>
+
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/elytabos.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_2jump.png" width=75%/> |
 
 Provides thrust while flying
 
