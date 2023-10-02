@@ -27,7 +27,9 @@ Adds a second, higher jump
 Provides thrust while flying
 
 # Horn Attack Upgrade Bug
-<img src=""/>
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/helm_attack_recipe.png" width=100%/> |  |
    
 <b>This ability depends on the species of the beetle</b>  
 
@@ -36,26 +38,37 @@ Provides thrust while flying
 **Junebug** helmets have a headbutt attack, which slows and stuns enemies.  
 
 # Nocturnal Upgrade Bug
-<img src=""/>
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/nightvision_recipe.png" width=100%/> |  |
+
 
 Enables night vision
 
 # Speed Boost Upgrade Bug
-<img src=""/>
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/speed_boost_recipe.png" width=100%/> |  |
 
 Enables faster movement
 
 # Step Height Upgrade Bug
-<img src=""/>
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/step_2_recipe.png" width=100%/> |  |
 
 Enables full-block step height
 
 # Velocity Protection Upgrade Bug
-<img src=""/>
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/velocity_recipe.png" width=100%/> |  |
 
 Negates damage from falling and elytra collision
 
 # Wall Crawler Upgrade Bug
-<img src=""/>  
+| | |
+| -------------- | -------------- |
+| <img src="https://dutchlicoriceland.neocities.org/wall_crawler_recipe.png" width=100%/> |  |
 
 Enables wall climbing
