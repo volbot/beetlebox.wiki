@@ -55,7 +55,7 @@ Enables faster movement
 # Step Height Upgrade Bug
 | | |
 | -------------- | -------------- |
-| <img src="https://dutchlicoriceland.neocities.org/step_2_recipe.png" width=100%/> |  |
+| <img src="https://dutchlicoriceland.neocities.org/step_2_recipe_fix.png" width=100%/> |  |
 
 Enables full-block step height
 
