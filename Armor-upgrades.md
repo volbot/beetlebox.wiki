@@ -6,25 +6,25 @@ To begin, you need to craft a **Dormant Beetle Upgrade Chip**. Each Upgrade Chip
 
 | | |
 | --------------- | --------------- |
-| <img src="https://dutchlicoriceland.neocities.org/Beetle_Elytra_Upgrade_Bug.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_Elytra_Upgrade_1.png" width=75%/> |
+| <img src="https://dutchlicoriceland.neocities.org/Beetle_Elytra_Upgrade_Bug.png" width=100%/> | |
 
-Enables elytra flight
+**Enables elytra flight**
 
 # Double Jump Upgrade Bug 
 
 | | |
 | -------------- | -------------- |
-| <img src="https://dutchlicoriceland.neocities.org/2JUMPUPGRADE.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_2jump.png" width=75%/> |
+| <img src="https://dutchlicoriceland.neocities.org/2JUMPUPGRADE.png" width=100%/> |  |
 
-Adds a second, higher jump
+**Adds a second, higher jump**
 
 # Elytra Boost Upgrade Bug
 
 | | |
 | -------------- | -------------- |
-| <img src="https://dutchlicoriceland.neocities.org/elytabos.png" width=100%/> | <img src="https://dutchlicoriceland.neocities.org/beetlecrafting_elytrabos.png" width=75%/> |
+| <img src="https://dutchlicoriceland.neocities.org/elytabos.png" width=100%/> | |
 
-Provides thrust while flying
+**Provides thrust while flying**
 
 # Horn Attack Upgrade Bug
 | | |
@@ -43,32 +43,32 @@ Provides thrust while flying
 | <img src="https://dutchlicoriceland.neocities.org/nightvision_recipe.png" width=100%/> |  |
 
 
-Enables night vision
+**Enables night vision**
 
 # Speed Boost Upgrade Bug
 | | |
 | -------------- | -------------- |
 | <img src="https://dutchlicoriceland.neocities.org/speed_boost_recipe.png" width=100%/> |  |
 
-Enables faster movement
+**Enables faster movement**
 
 # Step Height Upgrade Bug
 | | |
 | -------------- | -------------- |
 | <img src="https://dutchlicoriceland.neocities.org/step_2_recipe_fix.png" width=100%/> |  |
 
-Enables full-block step height
+**Enables full-block step height**
 
 # Velocity Protection Upgrade Bug
 | | |
 | -------------- | -------------- |
 | <img src="https://dutchlicoriceland.neocities.org/velocity_recipe.png" width=100%/> |  |
 
-Negates damage from falling and elytra collision
+**Negates damage from falling and elytra collision**
 
 # Wall Crawler Upgrade Bug
 | | |
 | -------------- | -------------- |
 | <img src="https://dutchlicoriceland.neocities.org/wall_crawler_recipe.png" width=100%/> |  |
 
-Enables wall climbing
+**Enables wall climbing**
