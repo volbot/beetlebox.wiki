@@ -1,5 +1,7 @@
 Each piece of armor can be upgraded to give the user enhanced abilities.  
-<b>To get the upgrade after creating its dormant form, right click on any beetle.</b>  
+<b>To get the upgrade after creating its dormant form, right click on any beetle.</b>
+
+<img src="https://dutchlicoriceland.neocities.org/beetlefeedsoul.gif" width=25%/>  
 
 # Beetle Elytra Upgrade Bug
 
