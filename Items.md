@@ -22,3 +22,8 @@ Combine this with sugar to get sugar gelatin.</p>
 which then can then be smelted to receive <b>Gelatin Glue</b>.
 
 <img src="https://dutchlicoriceland.neocities.org/smeltingcraft.png"/> 
+
+# Ash Wood
+Ash wood can be used as a building material as well as being useful in various crafting recipes.
+
+<img src="https://dutchlicoriceland.neocities.org/ash.gif"/>
