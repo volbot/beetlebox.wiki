@@ -1,9 +1,6 @@
 
-Beetle armor offers the same protection as diamond armor, with the ability to add upgrades. 
- 
-Below is an example of how to craft the leggings. To create the other pieces, change the center diamond armor with the piece you want to craft. To change the style of armor, change the 4 elytrons in each corner. For more information use REI or EMI to look at the recipes.   
-   
-<img src="https://dutchlicoriceland.neocities.org/crafting%20examplewiki.png"/> 
+**Beetle armor offers the same protection as diamond armor, with the ability to add upgrades.**
+  
      
 | <h1>Kabutomushi Armor</h1> | <h1>Hercules Armor</h1> |
 | --------------- | --------------- |
