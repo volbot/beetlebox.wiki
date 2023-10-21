@@ -16,7 +16,7 @@
 | <b>Brick Stairs</b> | Enables automatic full-block step height | <i><b><h4>Step Height Boost</b></i></h4> | Boots |
 | <b>Cobweb</b> | Prevents damage from falling and elytra collisions | <i><b><h4>Velocity Protection</b></i></h4> | Leggings |
 | <b>Golden Carrot</b> | Enables Night Vision (Helmet) | <i><b><h4>Nocturnal</i></b></h4> | Helmet |
-| <b>Diamond Sword</b> | Adds a horn attack when hitting enemies while flying. The ability depends on the specie of beetle used to craft the helmet. <br>&nbsp;&nbsp;&nbsp;<b>Kabutomushi</b>, <b>Atlas</b>, <b>Elephant</b>, and <b>Actaeon</b> have a '<b>flip</b>' attack, that launches enemies upward<br>&nbsp;&nbsp;&nbsp;<b>Titanus</b>, <b>Tityus</b>, and <b>Herculues</b> have a '<b>pinch</b>' attack, that applies a wither effect<br>&nbsp;&nbsp;&nbsp;<b>Junebug</b> is the only one that has a '<b>headbutt</b>' attack, that applies slowness | <i><b><h4>Horn Attack</i></b></h4> | Helmet |
+| <b>Diamond Sword</b> | Adds a horn attack when hitting enemies. The ability depends on the specie of beetle used to craft the helmet. <br>&nbsp;&nbsp;&nbsp;<b>Kabutomushi</b>, <b>Atlas</b>, <b>Elephant</b>, and <b>Actaeon</b> have a '<b>flip</b>' attack, that launches enemies upward<br>&nbsp;&nbsp;&nbsp;<b>Titanus</b>, <b>Tityus</b>, and <b>Herculues</b> have a '<b>pinch</b>' attack, that applies a wither effect<br>&nbsp;&nbsp;&nbsp;<b>Junebug</b> is the only one that has a '<b>headbutt</b>' attack, that applies slowness | <i><b><h4>Horn Attack</i></b></h4> | Helmet |
 
 ***
 
