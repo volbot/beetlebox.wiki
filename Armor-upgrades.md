@@ -22,6 +22,6 @@
 
 <b>To get the upgrade after creating its dormant form, right click on any beetle.</b> 
 
-<img src="https://dutchlicoriceland.neocities.org/beetlearmorrightclick.gif" width=25%></img>
+<img src="https://dutchlicoriceland.neocities.org/beetlearmorrightclick.gif" width=50%></img>
 
 
