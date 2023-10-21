@@ -24,4 +24,6 @@
 
 <img src="https://dutchlicoriceland.neocities.org/beetlearmorrightclick.gif" width=500px></img>
 
+<b>Then throw the armor piece and upgrade next to each other on the ground to upgrade the armor.</b>
+
 
