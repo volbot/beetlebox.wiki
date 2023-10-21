@@ -34,6 +34,24 @@
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Armor#actaeon-armor">Actaeon Armor**
 
+# Armor Upgrades
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#beetle-elytra">Beetle Elytra Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#elytra-boost">Elytra Boost Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#double-jump">Double Jump Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#step-height-boost">Step Height Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#step-height-boost">Step Height Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#velocity-protection">Velocity Protection Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#nocturnal">Nocturnal Upgrade Bug**
+
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#horn-attack">Horn Attack Upgrade Bug**
+
 # Items
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#capturing-beetles">Beetle Jar**
@@ -59,16 +77,6 @@
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Cactus Syrup**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Beetle Jelly**
-
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">Dormant Beetle Upgrade**
-
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#helmet-attack-upgrade-chip">Helmet Attack Upgrade Chip**
-
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#chestplate-elytra-upgrade-chip">Chestplate Elytra Upgrade Chip**
-
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#leggings-wall-climb-upgrade-chip">Leggings Wall-Climb Upgrade Chip**
-
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#boots-fall-damage-upgrade-chip">Boots Fall-Damage Upgrade Chip**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Items#beetle-tank">Beetle Tank**
 
