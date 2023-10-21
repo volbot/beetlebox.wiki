@@ -9,14 +9,14 @@
 
 | <b>Item</b> | Ability | <b><i>Ability Name</b></i> | Armor Slot |
 | --------------- | --------------- | --------------- | --------------- |
-| <b>Elytra</b> | Enables Elytra Flight on beetle armor | <b><i>Beetle Elytra</b></i> | Chestplate |
-| <b>Firework Rocket</b> | Provides thrust while flying. Press 'r' to activate | <i><b>Elytra Boost</i></b> | Chestplate |
-| <b>Rabbit Foot</b> | Adds a second, higher jump. Jumping mid-air cancels Elytra flight for precise landings | Double Jump | Boots |
+| <b>Elytra</b> | Enables Elytra Flight on beetle armor | <b><i><h4>Beetle Elytra</b></i></h4> | Chestplate |
+| <b>Firework Rocket</b> | Provides thrust while flying. Press 'r' to activate | <i><b><h4>Elytra Boost</i></b></h4> | Chestplate |
+| <b>Rabbit Foot</b> | Adds a second, higher jump. Jumping mid-air cancels Elytra flight for precise landings | <i><b><h4>Double Jump<i><b></h4> | Boots |
 | <b>Minecart</b> |  |  |  |
-| <b>Brick Stairs</b> | Enables automatic full-block step height | <i><b>Step Height Boost</b></i> | Boots |
-| <b>Cobweb</b> | Prevents damage from falling and elytra collisions | <i><b>Velocity Protection</b></i> | Leggings |
-| <b>Golden Carrot</b> | Enables Night Vision (Helmet) | Nocturnal | Helmet |
-| <b>Diamond Sword</b> | Adds a horn attack when hitting enemies while flying. The ability depends on the specie of beetle used to craft the helmet. <br>&nbsp;&nbsp;&nbsp;Kabutomushi<br>&nbsp;&nbsp;&nbsp; Other<br>&nbsp;&nbsp;&nbsp; Other | Horn Attack | Helmet |
+| <b>Brick Stairs</b> | Enables automatic full-block step height | <i><b><h4>Step Height Boost</b></i></h4> | Boots |
+| <b>Cobweb</b> | Prevents damage from falling and elytra collisions | <i><b><h4>Velocity Protection</b></i></h4> | Leggings |
+| <b>Golden Carrot</b> | Enables Night Vision (Helmet) | <i><b><h4>Nocturnal</i></b></h4> | Helmet |
+| <b>Diamond Sword</b> | Adds a horn attack when hitting enemies while flying. The ability depends on the specie of beetle used to craft the helmet. <br>&nbsp;&nbsp;&nbsp;Kabutomushi<br>&nbsp;&nbsp;&nbsp; Other<br>&nbsp;&nbsp;&nbsp; Other | <i><b><h4>Horn Attack</i></b></h4> | Helmet |
 
 ***
 
