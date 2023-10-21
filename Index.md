@@ -44,7 +44,7 @@
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#step-height-boost">Step Height Upgrade Bug**
 
-**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#step-height-boost">Step Height Upgrade Bug**
+**<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#speed-boost">Speed Boost Upgrade Bug**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades#velocity-protection">Velocity Protection Upgrade Bug**
 
@@ -55,8 +55,6 @@
 # Items
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#capturing-beetles">Beetle Jar**
-
-**Legendary Beetle Jar**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#capturing-beetles">Catching Net**
 
@@ -79,8 +77,6 @@
 **<a href="https://github.com/volbot/beetlebox/wiki/Beetles#beetle-jelly">Beetle Jelly**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Items#beetle-tank">Beetle Tank**
-
-**Legendary Beetle Tank**
 
 **<a href="https://github.com/volbot/beetlebox/wiki/Items#boiler">Boiler**
 
