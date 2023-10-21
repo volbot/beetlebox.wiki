@@ -3,9 +3,9 @@
 
 ***
 
-|  |  |
+| Recipes | Materials |
 | --------------- | --------------- |
-| <img src="https://dutchlicoriceland.neocities.org/armourupgrades.gif" width=500px></img> | <b>The domrant upgrade requires:</b><br> 4x Obsidean<br> 2x Beetle Husk<br> 2x Nether Wart<br> 1x the items listed below  |  
+| <img src="https://dutchlicoriceland.neocities.org/armourupgrades.gif" width=500px></img> | 4x Obsidean<br> 2x Beetle Husk<br> 2x Nether Wart<br> 1x the items listed below  |  
 
 | <b>Item</b> | Ability | <b><i>Ability Name</b></i> | Armor Slot |
 | --------------- | --------------- | --------------- | --------------- |
