@@ -31,6 +31,8 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 # Beetle Jelly 
   
-<img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"/>
+<img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
+
+<img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img>
 
 
