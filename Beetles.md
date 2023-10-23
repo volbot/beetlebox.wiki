@@ -26,9 +26,9 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 # Beetle Jelly
 
-Beetle jelly is used for taming and increasing/decreasing the stats of beetles.
+**Beetle jelly is used for taming and increasing/decreasing the stats of beetles.**
 
-First, fruit syrup is needed to craft the jelly. This is made by placing the fruit in the boiler.
+**First, fruit syrup is needed to craft the jelly. This is made by placing the fruit in the boiler.**
 
 <img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=45%></img>
 | Item | Syrup |
@@ -38,7 +38,7 @@ First, fruit syrup is needed to craft the jelly. This is made by placing the fru
 | Melon Slice | Melon Syrup |
 | Apple | Apple Syrup |
 
-Below are the crafting recipes for each type of jelly, as well as their different effects.
+**Below are the crafting recipes for each type of jelly, as well as their different effects.**
   
 <img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
 
