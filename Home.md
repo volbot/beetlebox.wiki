@@ -4,8 +4,8 @@
 <body>
 
 <div>
-Welcome to the beetlebox wiki!  
-Here you will find useful information on crafting recipes, machines, and other features within beetlebox.  
+Welcome to the Beetlebox wiki!  
+Here you will find useful information on crafting recipes, machines, and other features within Beetlebox.
 
 <a href="https://github.com/volbot/beetlebox/wiki/Beetles">Beetles and Jelly</a>    
   
