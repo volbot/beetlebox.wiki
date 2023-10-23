@@ -37,6 +37,13 @@ First, fruit syrup is needed to craft the jelly. This is made by placing the fru
 
 <img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=45%></img>
 
+| Item | Syrup |
+| --------------- | --------------- |
+| Sugar | Sugar Syrup |
+| Sweet Berry | Berry Syrup |
+| Melon Slice | Melon Syrup |
+| Apple | Apple Syrup |
+
 Below are the crafting recipes for each type of jelly, as well as their different effects.
   
 <img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
