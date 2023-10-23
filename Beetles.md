@@ -33,10 +33,26 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 Beetle jelly is used for taming and increasing/decreasing the stats of beetles.
 
+First, fruit syrup is needed to craft the jelly. This is made by placing the fruit in the boiler.
+
+<img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=35%></img>
+
 Below are the crafting recipes for each type of jelly, as well as their different effects.
   
 <img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
 
+| Jelly Type | Effect |
+| --------------- | --------------- |
+| Sugar Jelly | Changes speed |
+| Berry Jelly | Changes damage |
+| Melon Jelly | Changes size |
+| Apple Jelly | Changes max health |
+
 <img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img>
+  
+| Modifier Type | Description |
+| --------------- | --------------- |
+| Directional Modifier | Tall grass makes beetle stats go up, regular grass makes beetle stats go down. |
+| Magnitude Modifier | Changes how much the stat on the beetle is increased. For example, |
 
 
