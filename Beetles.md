@@ -1,21 +1,16 @@
 # Spawns
 While beetles inhabit every biome in the overworld, specific ones are found within specific biomes. Every type of beetle will spawn in floral biomes.
    
-<b>KABUTOMUSHI</b> - Forests 
-
-<b>HERCULES</b> - Jungles
-
-<b>TITANUS</b> - Forests, Jungles
-
-**ATLAS** - Jungles
-
-**ELEPHANT** - Jungles
-
-**TITYUS** - Forests, Plains
-
-**JUNEBUG** - Forests, Plains, Hot areas
-
-**ACTAEON** - Jungles 
+| Beetle | Spawn Location |
+| --------------- | --------------- |
+| <b>KABUTOMUSHI</b> | Forests |
+| <b>HERCULES</b> | Jungles |
+| <b>TITANUS</b> | Forests, Jungles |
+| **ATLAS** | Jungles |
+| **ELEPHANT** | Jungles |
+| **TITYUS** | Forests, Plains |
+| **JUNEBUG** | Forests, Plains, Hot areas |
+| **ACTAEON** | Jungles |
 
 # Capturing Beetles
 Beetles are able to be captured and put into jars! 
@@ -36,7 +31,6 @@ Beetle jelly is used for taming and increasing/decreasing the stats of beetles.
 First, fruit syrup is needed to craft the jelly. This is made by placing the fruit in the boiler.
 
 <img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=45%></img>
-
 | Item | Syrup |
 | --------------- | --------------- |
 | Sugar | Sugar Syrup |
