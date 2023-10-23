@@ -29,7 +29,11 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 # Breeding 
 
-# Beetle Jelly 
+# Beetle Jelly
+
+Beetle jelly is used for taming and increasing/decreasing the stats of beetles.
+
+Below are the crafting recipes for each type of jelly, as well as their different effects.
   
 <img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
 
