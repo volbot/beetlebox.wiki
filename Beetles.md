@@ -30,13 +30,23 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 **First, fruit syrup is needed to craft the jelly. This is made by placing fruit in the boiler.**
 
-<img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=45%></img>
-| Item | Syrup |
-| --------------- | --------------- |
-| Sugar | Sugar Syrup |
-| Sweet Berry | Berry Syrup |
-| Melon Slice | Melon Syrup |
-| Apple | Apple Syrup |
+<table>
+<tr>
+<th rowspan="5"><img src="https://dutchlicoriceland.neocities.org/boilingfruit2.gif" width=425px></img></th><th>Item</th><th>Syrup</th>
+</tr>
+<tr>
+<td>Sugar Jelly</td><td>Sugar Syrup</td>
+</tr>
+<tr>
+<td>Berry Jelly</td><td>Berry Syrup</td>
+</tr>
+<tr>
+<td>Melon Jelly</td><td>Melon Syrup</td>
+</tr>
+<tr>
+<td>Apple Jelly</td><td>Apple Syrup</td>
+</tr>
+</table>
 
 **Below are the crafting recipes for each type of jelly, as well as their different effects.**
   
@@ -74,4 +84,3 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 </table>
 
 **&nbsp; In this example, Berry Syrup will be crafted that +1x's the beetles damage.**
-
