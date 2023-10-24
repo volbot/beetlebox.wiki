@@ -40,14 +40,23 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 **Below are the crafting recipes for each type of jelly, as well as their different effects.**
   
-<img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img>
-
-| Jelly Type | Effect |
-| --------------- | --------------- |
-| Sugar Jelly | Changes speed |
-| Berry Jelly | Changes damage |
-| Melon Jelly | Changes size |
-| Apple Jelly | Changes max health |
+<table>
+<tr>
+<th rowspan="5"><img src="https://dutchlicoriceland.neocities.org/jellycrafting.gif"></img></th><th>Jelly Type</th><th>Effect</th>
+</tr>
+<tr>
+<td>Sugar Jelly</td><td>Changes speed</td>
+</tr>
+<tr>
+<td>Berry Jelly</td><td>Changes damage</td>
+</tr>
+<tr>
+<td>Melon Jelly</td><td>Changes size</td>
+</tr>
+<tr>
+<td>Apple Jelly</td><td>Changes max health</td>
+</tr>
+</table>
 
 <img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img>
   
@@ -57,5 +66,3 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 | Magnitude Modifier | Changes how much the stat on the beetle is increased. |
 
 **&nbsp; In this example, Berry Syrup will be crafted that +1x's the beetles damage.**
-
-
