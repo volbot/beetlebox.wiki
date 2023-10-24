@@ -74,9 +74,6 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 
 <table>
 <tr>
-<td colspan="2"><img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img></td>
-</tr>
-<tr>
 <th>Modifier Type</th><th>Description</th>
 </tr>
 <tr>
@@ -84,6 +81,9 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 </tr>
 <tr>
 <td>Magnitude Modifier</td><td>Changes how much the stat on the beetle is increased.</td>
+</tr>
+<tr>
+<td colspan="2"><img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img></td>
 </tr>
 </table>
 
