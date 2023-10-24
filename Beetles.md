@@ -58,11 +58,20 @@ Once in a jar the beetle can be right clicked anywhere to release it, or can be 
 </tr>
 </table>
 
-<img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img>
-  
-| Modifier Type | Description |
-| --------------- | --------------- |
-| Directional Modifier | Tall grass makes beetle stats go up, regular grass makes beetle stats go down. |
-| Magnitude Modifier | Changes how much the stat on the beetle is increased. |
+<table>
+<tr>
+<td colspan="2"><img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img></td>
+</tr>
+<tr>
+<th>Modifier Type</th><th>Description</th>
+</tr>
+<tr>
+<td>Directional Modifier</td><td>Tall grass makes beetle stats go up, regular grass makes beetle stats go down.</td>
+</tr>
+<tr>
+<td>Magnitude Modifier</td><td>Changes how much the stat on the beetle is increased.</td>
+</tr>
+</table>
 
 **&nbsp; In this example, Berry Syrup will be crafted that +1x's the beetles damage.**
+
