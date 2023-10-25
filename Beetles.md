@@ -13,18 +13,16 @@ While beetles inhabit every biome in the overworld, specific ones are found with
 | **ACTAEON** | Jungles |
 
 # Capturing Beetles 
+Beetles are able to be captured and put into jars!<br>To capture a beetle, you will first need to craft a <b>Catching Net</b> and a <b>Beetle Jar</b>
 
 <table>
-<tr>
-<td colspan="2">Beetles are able to be captured and put into jars!<br>To capture a beetle, you will first need to craft a <b>Catching Net</b> and a <b>Beetle Jar</b>.</br></td>
-</tr>
 <tr>
 <td><img src="https://dutchlicoriceland.neocities.org/netrecipewwik.png" width=425px></img></td><td><img src="https://dutchlicoriceland.neocities.org/jarrecipewiki.png" width=425px></img> </td>
 </tr>
 </table> 
 
-Once crafted, simply find your desired target and right click with the **Catching Net**. This will transfer the beetle to the jar in your inventory.   
-Once in a jar the beetle can be right clicked anywhere to release it, or can be right clicked on a **Beetle Tank** for further storage.  
+Once crafted, simply find your desired target and right-click with the Catching Net. This will transfer the beetle to the jar in your inventory.
+Once in a jar, you can right-click anywhere to release it or put it inside of a Beetle Tank. 
 
 # Breeding 
 
