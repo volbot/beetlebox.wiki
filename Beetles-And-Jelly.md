@@ -48,9 +48,9 @@ The <b>Beetle Tank</b> is able to store beetles without them walking around in t
 
 # Beetle Jelly
 
-**Beetle jelly is used for taming and increasing/decreasing the stats of beetles.**
+&nbsp; **Beetle jelly is used for taming and increasing/decreasing the stats of beetles.**
 
-**First, fruit syrup is needed to craft the jelly. This is made by placing fruit in the boiler.**
+&nbsp; **First, fruit syrup is needed to craft the jelly. This is made by placing fruit in the boiler.**
 
 <table>
 <tr>
@@ -70,7 +70,7 @@ The <b>Beetle Tank</b> is able to store beetles without them walking around in t
 </tr>
 </table>
 
-**Once the syrup is made, it can be combined with other ingredients to make a jelly.**
+&nbsp; **Once the syrup is made, it can be combined with other ingredients to make a jelly.**
   
 <table>
 <tr>
