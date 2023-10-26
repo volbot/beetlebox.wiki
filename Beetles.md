@@ -40,6 +40,10 @@ While beetles inhabit every biome in the overworld, specific ones are found with
 Once crafted, simply find your desired target and right-click with the Catching Net. This will transfer the beetle to the jar in your inventory.
 Once in a jar, you can right-click anywhere to release it or put it inside of a Beetle Tank. 
 
+# Beetle Tank  
+
+The <b>Beetle Tank</b> is able to store beetles without them walking around in the overworld. To add a beetle to a tank, right click it with a filled <b>Beetle Jar</b> to transfer it. This feature will be heavily expanded upon in future updates. 
+
 # Breeding 
 
 # Beetle Jelly
