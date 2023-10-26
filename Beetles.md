@@ -1,19 +1,35 @@
 # Spawns
 While beetles inhabit every biome in the overworld, specific ones are found within specific biomes. Every type of beetle will spawn in floral biomes.
-   
-| Beetle | Spawn Location |
-| --------------- | --------------- |
-| <b>KABUTOMUSHI</b> | Forests |
-| <b>HERCULES</b> | Jungles |
-| <b>TITANUS</b> | Forests, Jungles |
-| **ATLAS** | Jungles |
-| **ELEPHANT** | Jungles |
-| **TITYUS** | Forests, Plains |
-| **JUNEBUG** | Forests, Plains, Hot areas |
-| **ACTAEON** | Jungles |
+<table>
+<tr>  
+ <th>Beetle</th><th>Spawn Location</th>
+</tr>
+<tr>
+<td><b>KABUTOMUSHI</b></td><td>Forests</td>
+</tr>
+<tr>
+<td><b>HERCULES</b></td><td>Jungles</td>
+</tr>
+<tr>
+<td><b>TITANUS</b></td><td>Forests, Jungles</td>
+</tr>
+<tr>
+<td><b>ATLAS</b></td><td>Jungles</td>
+<tr>
+<td><b>ELEPHANT</b></td><td>Jungles</td>
+</tr>
+<tr>
+<td><b>TITYUS</b></td><td>Forests, Plains</td>
+<tr>
+<td><b>JUNEBUG</b></td><td>Forests, Plains, Hot areas</td>
+</tr>
+<tr>
+<td><b>ACTAEON</b></td><td>Jungles</td>
+</tr>
+</table>
 
 # Capturing Beetles 
-Beetles are able to be captured and put into jars!<br>To capture a beetle, you will first need to craft a <b>Catching Net</b> and a <b>Beetle Jar</b>
+<p>Beetles are able to be captured and put into jars!<br>To capture a beetle, you will first need to craft a <b>Catching Net</b> and a <b>Beetle Jar</b></p>
 
 <table>
 <tr>
