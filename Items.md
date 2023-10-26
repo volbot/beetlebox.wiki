@@ -1,7 +1,3 @@
-# Beetle Tank  
-
-The <b>Beetle Tank</b> is able to store beetles without them walking around in the overworld. To add a beetle to a tank, right click it with a filled <b>Beetle Jar</b> to transfer it. This feature will be heavily expanded upon in future updates.  
-
 # Boiler  
 The boiler is an essential part of the mod and is used to craft Gelatin Glue and Beetle Jelly.
 To use it, put the tank above a heat source (campfire, lava, etc.) and fill it with water.
