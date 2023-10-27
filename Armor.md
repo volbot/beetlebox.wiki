@@ -19,6 +19,12 @@
 | :-------------: | :-------------: |
 | <img src="https://dutchlicoriceland.neocities.org/june%20armorwiki.png"/> | <img src="https://dutchlicoriceland.neocities.org/aceton%20armorwiki.png"/> |
 
+<table>
+<th>Armors</th>
+<tr>
+<td><img src="https://dutchlicoriceland.neocities.org/armor_cropped.gif" width=50%></img></td>
+</tr>
+</table>
 
 
 
