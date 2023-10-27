@@ -101,7 +101,7 @@ The <b>Beetle Tank</b> is able to store beetles without them walking around in t
 <td>Magnitude Modifier</td><td>Changes how much the stat on the beetle is increased.</td>
 </tr>
 <tr>
-<td colspan="2"><img src="https://dutchlicoriceland.neocities.org/realapplesyrupexamplefin1.png"></img></td>
+<td colspan="2"><img src="https://dutchlicoriceland.neocities.org/realapplesyrupexample1.png"></img></td>
 </tr>
 </table>
 
