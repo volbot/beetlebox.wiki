@@ -5,7 +5,7 @@
 <div>
 <table>
 <tr>
-<td><img src="https://dutchlicoriceland.neocities.org/armor_helmets.gif"></img>
+<td><img src=""></img>
 </td>
 </tr>
 </table>
