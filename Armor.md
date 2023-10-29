@@ -16,7 +16,7 @@
 </tr>
 <tr>
 
-<td align="center"><img src="https://dutchlicoriceland.neocities.org/boots.gif"></img></td>
+<td align="center"><img src="https://dutchlicoriceland.neocities.org/boots.gif" width=65%></img></td>
 
 <td><img src="https://dutchlicoriceland.neocities.org/leggings.gif"></img></td>
 </tr>
