@@ -12,11 +12,10 @@
 <td><img src="https://dutchlicoriceland.neocities.org/armor_helmets600.gif"></img></td>
 </tr>
 <tr>
-<td><img src="https://dutchlicoriceland.neocities.org/chestplatearmor600.gif></img></td>
+<td><img src="https://dutchlicoriceland.neocities.org/chestplatearmor600.gif"></img></td>
 </tr>
 </table>
 </div>
-
 
 
 
