@@ -9,7 +9,10 @@
 <th colspan="2"><h1>Armors</h1></th>
 <tr>
 <td rowspan="2"><img src="https://dutchlicoriceland.neocities.org/armor_cropped.gif" width=500px></img></td>
-<td><img src="https://dutchlicoriceland.neocities.org/bigtest.gif"></img></td>
+<td><img src="https://dutchlicoriceland.neocities.org/armor_helmets600.gif"></img></td>
+</tr>
+<tr>
+<td><img src="https://dutchlicoriceland.neocities.org/chestplatearmor600.gif></img></td>
 </tr>
 </table>
 </div>
