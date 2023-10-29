@@ -15,7 +15,7 @@
 <td><img src="https://dutchlicoriceland.neocities.org/chestplatearmor600.gif"></img></td>
 </tr>
 <tr>
-<td align="center"><img src="https://dutchlicoriceland.neocities.org/boots.gif"></img></td><td><img src="https://dutchlicoriceland.neocities.org/leggings.gif"></img></td>
+<td><img src="https://dutchlicoriceland.neocities.org/boots.gif"></img></td><td><img src="https://dutchlicoriceland.neocities.org/leggings.gif"></img></td>
 </tr>
 </table>
 </div>
