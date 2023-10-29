@@ -8,7 +8,7 @@
 <table>
 <th colspan="2"><h1>Armors</h1></th>
 <tr>
-<td rowspan="2"><img src="https://dutchlicoriceland.neocities.org/armor_cropped.gif" width=500px></img></td>
+<td rowspan="2"><img src="https://dutchlicoriceland.neocities.org/testarmors1.gif" width=500px></img></td>
 <td><img src="https://dutchlicoriceland.neocities.org/armor_helmets600.gif"></img></td>
 </tr>
 <tr>
