@@ -22,6 +22,7 @@
 </tr>
 </table>
 </div>
+<p><b>After making beetle armor, it can be <a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">upgraded</a> to give the user new abilities.</b></p>
 
 
 
