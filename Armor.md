@@ -1,5 +1,5 @@
 <div align="left">
-<b>Beetle armor offers the same protection as diamond armor, with the ability to add upgrades.</b>
+<b>Beetle armor offers the same protection as diamond armor, with the ability to add  <a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">upgrades.</a></b>
 </div>
 
 
@@ -22,7 +22,7 @@
 </tr>
 </table>
 </div>
-<p><b>After making beetle armor, it can be <a href="https://github.com/volbot/beetlebox/wiki/Armor-upgrades">upgraded</a> to give the user new abilities.</b></p>
+
 
 
 
